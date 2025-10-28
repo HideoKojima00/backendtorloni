@@ -1,0 +1,14 @@
+C:\Users\46290704869\Documents\backendtorloni\agenciabancaria\agenciabancaria\bin\Debug\net9.0\agenciabancaria.exe
+C:\Users\46290704869\Documents\backendtorloni\agenciabancaria\agenciabancaria\bin\Debug\net9.0\agenciabancaria.deps.json
+C:\Users\46290704869\Documents\backendtorloni\agenciabancaria\agenciabancaria\bin\Debug\net9.0\agenciabancaria.runtimeconfig.json
+C:\Users\46290704869\Documents\backendtorloni\agenciabancaria\agenciabancaria\bin\Debug\net9.0\agenciabancaria.dll
+C:\Users\46290704869\Documents\backendtorloni\agenciabancaria\agenciabancaria\bin\Debug\net9.0\agenciabancaria.pdb
+C:\Users\46290704869\Documents\backendtorloni\agenciabancaria\agenciabancaria\obj\Debug\net9.0\agenciabancaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\46290704869\Documents\backendtorloni\agenciabancaria\agenciabancaria\obj\Debug\net9.0\agenciabancaria.AssemblyInfoInputs.cache
+C:\Users\46290704869\Documents\backendtorloni\agenciabancaria\agenciabancaria\obj\Debug\net9.0\agenciabancaria.AssemblyInfo.cs
+C:\Users\46290704869\Documents\backendtorloni\agenciabancaria\agenciabancaria\obj\Debug\net9.0\agenciabancaria.csproj.CoreCompileInputs.cache
+C:\Users\46290704869\Documents\backendtorloni\agenciabancaria\agenciabancaria\obj\Debug\net9.0\agenciabancaria.dll
+C:\Users\46290704869\Documents\backendtorloni\agenciabancaria\agenciabancaria\obj\Debug\net9.0\refint\agenciabancaria.dll
+C:\Users\46290704869\Documents\backendtorloni\agenciabancaria\agenciabancaria\obj\Debug\net9.0\agenciabancaria.pdb
+C:\Users\46290704869\Documents\backendtorloni\agenciabancaria\agenciabancaria\obj\Debug\net9.0\agenciabancaria.genruntimeconfig.cache
+C:\Users\46290704869\Documents\backendtorloni\agenciabancaria\agenciabancaria\obj\Debug\net9.0\ref\agenciabancaria.dll
