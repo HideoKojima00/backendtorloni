@@ -1,0 +1,15 @@
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\Basic\obj\Debug\net9.0\Basic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\Basic\obj\Debug\net9.0\Basic.AssemblyInfoInputs.cache
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\Basic\obj\Debug\net9.0\Basic.AssemblyInfo.cs
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\Basic\obj\Debug\net9.0\Basic.csproj.CoreCompileInputs.cache
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\Basic\obj\Debug\net9.0\Basic.sourcelink.json
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\Basic\bin\Debug\net9.0\Basic.exe
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\Basic\bin\Debug\net9.0\Basic.deps.json
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\Basic\bin\Debug\net9.0\Basic.runtimeconfig.json
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\Basic\bin\Debug\net9.0\Basic.dll
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\Basic\bin\Debug\net9.0\Basic.pdb
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\Basic\obj\Debug\net9.0\Basic.dll
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\Basic\obj\Debug\net9.0\refint\Basic.dll
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\Basic\obj\Debug\net9.0\Basic.pdb
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\Basic\obj\Debug\net9.0\Basic.genruntimeconfig.cache
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\Basic\obj\Debug\net9.0\ref\Basic.dll

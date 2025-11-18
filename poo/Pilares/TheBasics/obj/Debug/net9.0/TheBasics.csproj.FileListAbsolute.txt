@@ -1,0 +1,5 @@
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\TheBasics\obj\Debug\net9.0\TheBasics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\TheBasics\obj\Debug\net9.0\TheBasics.AssemblyInfoInputs.cache
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\TheBasics\obj\Debug\net9.0\TheBasics.AssemblyInfo.cs
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\TheBasics\obj\Debug\net9.0\TheBasics.csproj.CoreCompileInputs.cache
+C:\Users\46290704869\Documents\backendtorloni\poo\Pilares\TheBasics\obj\Debug\net9.0\TheBasics.sourcelink.json

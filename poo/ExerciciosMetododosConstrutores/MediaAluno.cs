@@ -4,7 +4,7 @@ namespace ExerciciosMetododosConstrutores
     {
         public string Nome;
 
-     public double Nota1; Nota2; Nota3;
+        public double Nota1; Nota2; Nota3;
 
         public MediaAluno(string nome, double n1, double n2, double n3)
         {
